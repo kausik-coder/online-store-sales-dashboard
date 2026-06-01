@@ -26,3 +26,4 @@ A Streamlit-based dashboard for analyzing online store sales data.
 pip install -r requirements.txt
 
 streamlit run app.py
+
